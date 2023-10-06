@@ -2,3 +2,4 @@
 
 - 2023-10-06: add metadata generation script
 - 2023-10-06: optimize tokenURI loop
+- 2023-10-06: refactor contract for gas efficiency
