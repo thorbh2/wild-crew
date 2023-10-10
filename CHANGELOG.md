@@ -4,3 +4,4 @@
 - 2023-10-06: optimize tokenURI loop
 - 2023-10-06: refactor contract for gas efficiency
 - 2023-10-10: add events for tracking
+- 2023-10-10: reduce contract size
