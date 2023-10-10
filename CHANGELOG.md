@@ -5,3 +5,4 @@
 - 2023-10-06: refactor contract for gas efficiency
 - 2023-10-10: add events for tracking
 - 2023-10-10: reduce contract size
+- 2023-10-10: style landing page
