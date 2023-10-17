@@ -8,3 +8,4 @@
 - 2023-10-10: style landing page
 - 2023-10-13: add tests for the allowlist
 - 2023-10-17: add batch mint support
+- 2023-10-17: update contract compiler
