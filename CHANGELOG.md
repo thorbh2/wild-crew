@@ -11,3 +11,4 @@
 - 2023-10-17: update contract compiler
 - 2023-10-17: style landing page
 - 2023-10-21: add security notes
+- 2023-10-21: refactor contract for gas efficiency
